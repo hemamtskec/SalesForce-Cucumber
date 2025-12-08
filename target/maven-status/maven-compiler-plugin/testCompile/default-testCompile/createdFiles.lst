@@ -1,5 +1,7 @@
 com\cucumber\runner\Runner.class
-com\cucumber\steps\Steps.class
 com\cucumber\pages\LoginPage.class
+com\cucumber\pages\ContactPage.class
+com\cucumber\steps\Steps.class
+com\cucumber\pages\OppPage.class
 com\cucumber\pages\HomePage.class
 com\cucumber\pages\LeadPage.class

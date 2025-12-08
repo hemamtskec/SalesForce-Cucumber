@@ -124,6 +124,11 @@ public class Steps extends BaseTest{
 	public void user_should_see_new_page(String elementName, String expectedText) {
 	    page.verifyMessage(elementName, expectedText);
 	}
+	
+	@Then("User click on Lookup Icon {string}{string}")
+	public void user_click_on_lookup_icon(String elementName, String optionName) {
+	    page.selectLookUpOption(elementName,optionName);
+	}
 
 	
 	@After

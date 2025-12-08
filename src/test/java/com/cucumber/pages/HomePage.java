@@ -14,6 +14,8 @@ public class HomePage extends BasePage{
 		addObject("logoutOption",By.xpath("//a[text()='Logout']"));
 		addObject("allTabSign",By.xpath("//img[@title='All Tabs']"));
 		addObject("leadLink",By.xpath("//img[@title='Leads']"));
+		addObject("opportunitiesLink",By.xpath("//img[@title='Opportunities']"));
+		addObject("contactLink",By.xpath("//img[@title='Contacts']"));
 	}
 	
 	

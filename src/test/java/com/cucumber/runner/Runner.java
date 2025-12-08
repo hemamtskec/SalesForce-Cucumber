@@ -9,7 +9,7 @@ import io.cucumber.junit.CucumberOptions;
 @RunWith(Cucumber.class)
 
 @CucumberOptions(
-		features= {"C:\\Workspace\\CucumberFramework\\Features\\SalesLoginPage.feature"},
+		features= {"C:\\Workspace\\CucumberFramework\\Features\\SalesContactPage.feature"},
 		glue= {"com.cucumber.steps"},
 		tags="@Smoke",
 		plugin= {"pretty","html:target/cucumber-reports/cucumber.html",

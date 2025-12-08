@@ -1,5 +1,5 @@
 Feature: SalesForce Lead Page Test Cases
-
+@Smoke
 Scenario: Login and navigate to Lead Page
 Given User Launch the application
 Given User is on "HomePage"
@@ -7,7 +7,7 @@ When User click on Link "allTabSign"
 Then User click on Link "leadLink"
 Then User is on "LeadPage"
 And User should see page "leadPage"
-
+@Smoke
 Scenario: Click on Leads dropdown and verify options
 Given User Launch the application
 Given User is on "HomePage"

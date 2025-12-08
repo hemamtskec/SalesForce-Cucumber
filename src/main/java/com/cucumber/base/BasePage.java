@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Set;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -45,6 +46,8 @@ public class BasePage {
 	public void enterintoTextBox(String elementName,String inputData) {
 		String inputValue= prop.getProperty(inputData);
 		WebElement element = getElement(elementName);
+		element.click();
+		element.clear();
 		element.sendKeys(inputValue);
 	}
 	
@@ -121,6 +124,42 @@ public class BasePage {
 		String actualOption = dropDown.getFirstSelectedOption().getText();
 		// Assert that option match exactly
         Assert.assertEquals(actualOption, expectedOption, "Actual option do not match expected Option.");
+	}
+
+	public void selectLookUpOption(String elementName, String optionName) {
+		
+				String parentWindow = driver.getWindowHandle();
+				WebElement element = getElement(elementName);
+				waitforWebElement(element);
+				element.click();
+				
+				Set<String> allWindows = driver.getWindowHandles();
+
+			    // Iterate through the handles
+			        	for (String windowHandle : allWindows) {
+			            if (!windowHandle.equals(parentWindow)) {
+			                // Switch to the child window
+			                driver.switchTo().window(windowHandle);
+			                
+			                try {
+			        			Thread.sleep(5000);
+			        		} catch (InterruptedException e) {
+			        			// TODO Auto-generated catch block
+			        			e.printStackTrace();
+			        		}
+			                
+			                driver.switchTo().frame("resultsFrame");
+			                
+			                WebElement option = getElement(optionName);
+							waitforWebElement(option);
+							option.click();
+			                
+			            	}
+					
+			        	}
+		        // Switch back to the parent window
+		        driver.switchTo().window(parentWindow);
+		
 	}
 
 }

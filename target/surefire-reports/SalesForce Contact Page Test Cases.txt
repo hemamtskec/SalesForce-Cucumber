@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
-Test set: SalesForce Login Page Test Cases
+Test set: SalesForce Contact Page Test Cases
 -------------------------------------------------------------------------------
-Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 38.53 s -- in SalesForce Login Page Test Cases
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 40.88 s -- in SalesForce Contact Page Test Cases
